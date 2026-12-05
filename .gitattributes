@@ -1,0 +1,5 @@
+# Never convert line endings in binary files (PDFs, app, images)
+*.pdf binary
+*.apk binary
+*.png binary
+*.jpg binary
