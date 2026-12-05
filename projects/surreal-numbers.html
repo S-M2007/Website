@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surreal Numbers &amp; Games — Siddharth Matia</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/lightbox.js" defer></script>
+</head>
+<body>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../projects.html" class="active">Projects</a></li>
+      <li><a href="../about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article class="project-page">
+
+      <nav class="breadcrumb">
+        <a href="../projects.html">Projects</a>
+        <span>/</span>
+        Surreal Numbers &amp; Games
+      </nav>
+
+      <header class="project-page-header">
+        <div class="project-icon-lg">♾️</div>
+        <h1>Surreal Numbers &amp; Games</h1>
+        <div class="project-meta">
+          <span class="tag">Math</span>
+          <span class="tag">Reading Program</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">React</span>
+          <span class="tag">Fall 2026</span>
+        </div>
+      </header>
+
+      <div class="project-page-body">
+
+        <div class="highlight-box">
+          <p>
+            A semester reading John H. Conway's <em>On Numbers and Games</em>. The book builds every
+            number, including infinitely large and infinitely small ones, from a single rule, and then
+            shows that the same idea describes two-player games. I gave a talk on it and built a web app
+            for playing the games.
+          </p>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+          <a href="https://surreal-playground.vercel.app" target="_blank" rel="noopener" class="btn btn-outline">
+            &#8599; Play the Surreal Playground
+          </a>
+          <a href="https://github.com/S-M2007/Surreal-Playground" target="_blank" rel="noopener" class="btn btn-outline">
+            &#8599; View the Code on GitHub
+          </a>
+        </div>
+
+        <h2>Overview</h2>
+        <p>
+          Through the Directed Reading Program (DRP) in the Rutgers University Department of
+          Mathematics, I spent Fall 2026 working through Conway's <em>On Numbers and Games</em> (ONAG)
+          with <strong style="color: var(--text-primary);">Danae Rupp</strong>, a PhD student, as my mentor.
+        </p>
+
+        <h2>What I Learned</h2>
+        <ul>
+          <li>
+            <strong style="color: var(--text-primary);">Surreal numbers.</strong> Conway builds every
+            number from one rule, x = {L | R}: a new number sits between the numbers on its left and the
+            numbers on its right. Starting from nothing, { | } = 0, numbers are created "day by day", and
+            the simplicity rule says {L | R} is the earliest-born number that fits. Past every finite day
+            come infinite numbers like ω, ω/2 and √ω, and infinitesimals like 1/ω, which is positive but
+            smaller than every positive real. This is how the surreals differ from the real numbers:
+            they break the Archimedean property.
+          </li>
+          <li>
+            <strong style="color: var(--text-primary);">Numbers as games.</strong> In partizan games the
+            two players have different moves. In Blue-Red Hackenbush, a stalk's value is literally one
+            player's advantage counted in moves, so ½ really is half a spare move. Some games, like
+            * = {0 | 0}, aren't numbers at all.
+          </li>
+          <li>
+            <strong style="color: var(--text-primary);">Impartial games.</strong> When both players have
+            the same moves, Nim is the key example: a position is a second-player win exactly when the
+            XOR (⊕) of the heap sizes is 0. The Sprague–Grundy theorem says every impartial game is
+            equivalent to a single Nim heap, which covers Green Hackenbush and the Silver Dollar game.
+          </li>
+          <li>
+            <strong style="color: var(--text-primary);">Further topics.</strong> Sign expansions, normal
+            forms, thermographs and hot games, nim-multiplication and the field On₂, misère Nim, and
+            Welter's game.
+          </li>
+        </ul>
+
+        <h2>Presentation</h2>
+        <p>
+          I gave a ~10-minute talk, "Surreal Numbers: What Is Not Forbidden", tracing how one definition
+          produces infinite numbers and infinitesimals, and how the same notation describes games,
+          ending with Nim.
+        </p>
+        <div style="margin-top:0.75rem;">
+          <a href="../surreal-numbers-slides.pdf" download class="btn btn-outline">
+            &#8595; Download Slides (PDF)
+          </a>
+        </div>
+
+        <h2>Surreal Playground</h2>
+        <p>
+          To make these ideas something you can play with, I built the Surreal Playground, a web app for
+          playing these games in the browser: Blue-Red Hackenbush, Green Hackenbush, Nim, and the Silver
+          Dollar game (with and without the dollar). You can play against the computer or another person.
+        </p>
+        <ul>
+          <li>Teaching toggles reveal each position's value, edge stresses, XOR tables and the winning move, with explanations</li>
+          <li>A position builder for setting up your own games</li>
+          <li>Dark mode</li>
+          <li>Built with TypeScript and React; deployed on Vercel</li>
+        </ul>
+
+        <!--
+          SCREENSHOT PLACEHOLDER: save a Playground screenshot as playground1.png in the
+          site root (next to app1.png), then uncomment this block.
+        <div class="screenshot-grid" style="grid-template-columns: 1fr;">
+          <figure>
+            <img src="../playground1.png" alt="Surreal Playground screenshot" />
+            <figcaption>Surreal Playground</figcaption>
+          </figure>
+        </div>
+        -->
+
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>Designed &amp; Built by Siddharth Matia</p>
+  </footer>
+
+</body>
+</html>
