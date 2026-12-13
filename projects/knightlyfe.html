@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KnightLyfe — Siddharth Matia</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script src="../js/lightbox.js" defer></script>
+</head>
+<body>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../projects.html" class="active">Projects</a></li>
+      <li><a href="../about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <article class="project-page">
+
+      <nav class="breadcrumb">
+        <a href="../projects.html">Projects</a>
+        <span>/</span>
+        KnightLyfe
+      </nav>
+
+      <header class="project-page-header">
+        <div class="project-icon-lg">🛡️</div>
+        <h1>KnightLyfe</h1>
+        <div class="project-meta">
+          <span class="tag">Web Dev</span>
+          <span class="tag">Next.js</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Python</span>
+          <span class="tag">Team Project</span>
+          <span class="tag">Fall 2026</span>
+        </div>
+      </header>
+
+      <div class="project-page-body">
+
+        <div class="highlight-box">
+          <p>
+            KnightLyfe gives Rutgers–New Brunswick students one place to find clubs and events that fit
+            them, keep track of them, and connect with members and club leaders. It's built especially
+            for freshmen, transfer students and commuters. I built it with a team through the Rutgers AI Club.
+          </p>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+          <a href="https://knightlyfe.vercel.app" target="_blank" rel="noopener" class="btn btn-outline">
+            &#8599; Visit KnightLyfe
+          </a>
+        </div>
+
+        <h2>Overview</h2>
+        <p>
+          KnightLyfe started out as BetterGetInvolved, was renamed clrub, and became KnightLyfe.
+          We presented it at the Rutgers AI Club project presentations in December 2026.
+        </p>
+
+        <h2>Features</h2>
+        <ul>
+          <li>
+            <strong style="color: var(--text-primary);">Personalized discovery.</strong> Swipe through
+            clubs, with a "Why this club" explanation for each recommendation.
+          </li>
+          <li>
+            <strong style="color: var(--text-primary);">Plain-language search.</strong> Queries like
+            "make friends who speak Korean", with filters for campus, free and beginner-friendly.
+          </li>
+          <li>
+            <strong style="color: var(--text-primary);">Events calendar and campus map.</strong> Real
+            Rutgers events refreshed daily, with RSVP and calendar export.
+          </li>
+          <li>
+            <strong style="color: var(--text-primary);">Community and club tools.</strong> Forums,
+            messaging, friends, and a dashboard for club managers.
+          </li>
+        </ul>
+
+        <h2>Screenshots</h2>
+        <div class="screenshot-grid" style="grid-template-columns: 1fr;">
+          <figure>
+            <img src="../knightlyfe1.png" alt="KnightLyfe home page with club search and a Made for you row of recommended clubs" />
+            <figcaption>Home page with search and "Made for you" recommendations</figcaption>
+          </figure>
+          <figure style="max-width: 420px; margin: 0 auto;">
+            <img src="../knightlyfe2.png" alt="KnightLyfe For you feed showing a club card with a Why this club explanation and Pass, Later and Follow buttons" />
+            <figcaption>"For you" swipe feed with "Why this club"</figcaption>
+          </figure>
+          <figure>
+            <img src="../knightlyfe3.png" alt="KnightLyfe campus map of Livingston with event pins and a list of upcoming on-campus events" />
+            <figcaption>Campus map with upcoming events</figcaption>
+          </figure>
+        </div>
+
+        <h2>My Role</h2>
+        <p>
+          I owned the data and infrastructure:
+        </p>
+        <ul>
+          <li>Pulling club profiles from The Arc with our own scripts</li>
+          <li>The daily event sync from Scarlet Sync</li>
+          <li>The back end and database setup</li>
+          <li>The ScarletMail-only accounts</li>
+          <li>
+            The recommendation system: a club knowledge graph that runs personalized PageRank to power
+            the "For you" feed
+          </li>
+        </ul>
+        <p>
+          I also worked on the club manager tools and the social features, and did the research for
+          the project.
+        </p>
+
+        <h2>How It's Built</h2>
+        <ul>
+          <li>Next.js front end and a FastAPI (Python) back end, deployed on Vercel</li>
+          <li>
+            Only Rutgers ScarletMail accounts can sign in, and the back end enforces this, not just
+            the front end
+          </li>
+          <li>"Sign in with Google" is being added</li>
+        </ul>
+
+        <p style="margin-top:1.5rem; font-size:0.85rem; color:var(--text-secondary);">
+          KnightLyfe is an independent student project and is not affiliated with Rutgers University.
+        </p>
+
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>Designed &amp; Built by Siddharth Matia</p>
+  </footer>
+
+</body>
+</html>
